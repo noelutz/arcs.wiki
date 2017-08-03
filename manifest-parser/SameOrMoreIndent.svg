@@ -1,0 +1,114 @@
+<?xml version="1.0" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" class="railroad-diagram" width="1657" height="81" viewBox="0 0 1657 81">
+<defs><style type="text/css"><![CDATA[ svg.railroad-diagram {
+  background-color: hsl(30,20%,95%);
+}
+svg.railroad-diagram path {
+  stroke-width: 3;
+  stroke: black;
+  fill: none;
+}
+svg.railroad-diagram text {
+  font: bold 14px monospace;
+  text-anchor: middle;
+  cursor: pointer;
+}
+svg.railroad-diagram text.label {
+  text-anchor: start;
+}
+svg.railroad-diagram text.comment {
+  font: italic 12px monospace;
+}
+svg.railroad-diagram rect {
+  stroke-width: 3;
+  stroke: black;
+  fill: hsl(120,100%,90%);
+}
+ ]]></style></defs>
+<g transform="translate(.5 .5)">
+<path d="M 20 31 v 20 m 10 -20 v 20 m -10 -10 h 20.5"></path>
+<g>
+<path d="M40 41h0"></path>
+<path d="M1616 41h0"></path>
+<g>
+<path d="M40 41h0"></path>
+<path d="M1528 41h0"></path>
+<g>
+<path d="M40 41h0"></path>
+<path d="M128 41h0"></path>
+<path d="M40 41a10 10 0 0 0 10 -10v0a10 10 0 0 1 10 -10"></path>
+<g>
+<path d="M60 21h48"></path>
+</g>
+<path d="M108 21a10 10 0 0 1 10 10v0a10 10 0 0 0 10 10"></path>
+<path d="M40 41h20"></path>
+<g>
+<path d="M60 41h0"></path>
+<path d="M108 41h0"></path>
+<path d="M60 41h10"></path>
+<g>
+<path d="M70 41h0"></path>
+<path d="M98 41h0"></path>
+<rect x="70" y="30" width="28" height="22" rx="10" ry="10"></rect>
+<text x="84" y="45"> </text>
+</g>
+<path d="M98 41h10"></path>
+<path d="M70 41a10 10 0 0 0 -10 10v0a10 10 0 0 0 10 10"></path>
+<g>
+<path d="M70 61h28"></path>
+</g>
+<path d="M98 61a10 10 0 0 0 10 -10v0a10 10 0 0 0 -10 -10"></path>
+</g>
+<path d="M108 41h20"></path>
+</g>
+<path d="M128 41h10"></path>
+<g>
+<path d="M138 41h0"></path>
+<path d="M1518 41h0"></path>
+<rect x="138" y="30" width="1380" height="22" rx="10" ry="10"></rect>
+<text x="828" y="45">&#91;match:
+  i = i.join('');
+  if (i.length >= indent.length) {
+    return true;
+  } else if (i.length &#60; indent.length) {
+    indent = indents.pop();
+    return false;
+  }
+&#93;</text>
+</g>
+<path d="M1518 41h10"></path>
+</g>
+<g>
+<path d="M1528 41h0"></path>
+<path d="M1616 41h0"></path>
+<path d="M1528 41a10 10 0 0 0 10 -10v0a10 10 0 0 1 10 -10"></path>
+<g>
+<path d="M1548 21h48"></path>
+</g>
+<path d="M1596 21a10 10 0 0 1 10 10v0a10 10 0 0 0 10 10"></path>
+<path d="M1528 41h20"></path>
+<g>
+<path d="M1548 41h0"></path>
+<path d="M1596 41h0"></path>
+<path d="M1548 41h10"></path>
+<g>
+<path d="M1558 41h0"></path>
+<path d="M1586 41h0"></path>
+<rect x="1558" y="30" width="28" height="22" rx="10" ry="10"></rect>
+<text x="1572" y="45"> </text>
+</g>
+<path d="M1586 41h10"></path>
+<path d="M1558 41a10 10 0 0 0 -10 10v0a10 10 0 0 0 10 10"></path>
+<g>
+<path d="M1558 61h28"></path>
+</g>
+<path d="M1586 61a10 10 0 0 0 10 -10v0a10 10 0 0 0 -10 -10"></path>
+</g>
+<path d="M1596 41h20"></path>
+</g>
+</g>
+<path d="M 1616 41 h 20 m -10 -10 v 20 m 10 -20 v 20"></path>
+</g>
+</svg>

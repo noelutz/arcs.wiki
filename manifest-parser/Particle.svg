@@ -1,0 +1,134 @@
+<?xml version="1.0" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" class="railroad-diagram" width="1117" height="72" viewBox="0 0 1117 72">
+<defs><style type="text/css"><![CDATA[ svg.railroad-diagram {
+  background-color: hsl(30,20%,95%);
+}
+svg.railroad-diagram path {
+  stroke-width: 3;
+  stroke: black;
+  fill: none;
+}
+svg.railroad-diagram text {
+  font: bold 14px monospace;
+  text-anchor: middle;
+  cursor: pointer;
+}
+svg.railroad-diagram text.label {
+  text-anchor: start;
+}
+svg.railroad-diagram text.comment {
+  font: italic 12px monospace;
+}
+svg.railroad-diagram rect {
+  stroke-width: 3;
+  stroke: black;
+  fill: hsl(120,100%,90%);
+}
+ ]]></style></defs>
+<g transform="translate(.5 .5)">
+<path d="M 20 31 v 20 m 10 -20 v 20 m -10 -10 h 20.5"></path>
+<g>
+<path d="M40 41h0"></path>
+<path d="M1076 41h0"></path>
+<path d="M40 41h10"></path>
+<g>
+<path d="M50 41h0"></path>
+<path d="M134 41h0"></path>
+<rect x="50" y="30" width="84" height="22" rx="10" ry="10"></rect>
+<text x="92" y="45">particle</text>
+</g>
+<path d="M134 41h10"></path>
+<path d="M144 41h10"></path>
+<g>
+<path d="M154 41h0"></path>
+<path d="M254 41h0"></path>
+<rect x="154" y="30" width="100" height="22"></rect>
+<text x="204" y="45">whiteSpace</text>
+</g>
+<path d="M254 41h10"></path>
+<path d="M264 41h10"></path>
+<g>
+<path d="M274 41h0"></path>
+<path d="M374 41h0"></path>
+<rect x="274" y="30" width="100" height="22"></rect>
+<text x="324" y="45">upperIdent</text>
+</g>
+<path d="M374 41h10"></path>
+<g>
+<path d="M384 41h0"></path>
+<path d="M776 41h0"></path>
+<path d="M384 41a10 10 0 0 0 10 -10v0a10 10 0 0 1 10 -10"></path>
+<g>
+<path d="M404 21h352"></path>
+</g>
+<path d="M756 21a10 10 0 0 1 10 10v0a10 10 0 0 0 10 10"></path>
+<path d="M384 41h20"></path>
+<g>
+<path d="M404 41h0"></path>
+<path d="M756 41h0"></path>
+<path d="M404 41h10"></path>
+<g>
+<path d="M414 41h0"></path>
+<path d="M514 41h0"></path>
+<rect x="414" y="30" width="100" height="22"></rect>
+<text x="464" y="45">whiteSpace</text>
+</g>
+<path d="M514 41h10"></path>
+<path d="M524 41h10"></path>
+<g>
+<path d="M534 41h0"></path>
+<path d="M570 41h0"></path>
+<rect x="534" y="30" width="36" height="22" rx="10" ry="10"></rect>
+<text x="552" y="45">in</text>
+</g>
+<path d="M570 41h10"></path>
+<path d="M580 41h10"></path>
+<g>
+<path d="M590 41h0"></path>
+<path d="M690 41h0"></path>
+<rect x="590" y="30" width="100" height="22"></rect>
+<text x="640" y="45">whiteSpace</text>
+</g>
+<path d="M690 41h10"></path>
+<path d="M700 41h10"></path>
+<g>
+<path d="M710 41h0"></path>
+<path d="M746 41h0"></path>
+<rect x="710" y="30" width="36" height="22"></rect>
+<text x="728" y="45">id</text>
+</g>
+<path d="M746 41h10"></path>
+</g>
+<path d="M756 41h20"></path>
+</g>
+<path d="M776 41h10"></path>
+<g>
+<path d="M786 41h0"></path>
+<path d="M910 41h0"></path>
+<rect x="786" y="30" width="124" height="22"></rect>
+<text x="848" y="45">eolWhiteSpace</text>
+</g>
+<path d="M910 41h10"></path>
+<g>
+<path d="M920 41h0"></path>
+<path d="M1076 41h0"></path>
+<path d="M920 41a10 10 0 0 0 10 -10v0a10 10 0 0 1 10 -10"></path>
+<g>
+<path d="M940 21h116"></path>
+</g>
+<path d="M1056 21a10 10 0 0 1 10 10v0a10 10 0 0 0 10 10"></path>
+<path d="M920 41h20"></path>
+<g>
+<path d="M940 41h0"></path>
+<path d="M1056 41h0"></path>
+<rect x="940" y="30" width="116" height="22"></rect>
+<text x="998" y="45">IndentedText</text>
+</g>
+<path d="M1056 41h20"></path>
+</g>
+</g>
+<path d="M 1076 41 h 20 m -10 -10 v 20 m 10 -20 v 20"></path>
+</g>
+</svg>

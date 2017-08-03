@@ -1,0 +1,181 @@
+<?xml version="1.0" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" class="railroad-diagram" width="1277" height="91" viewBox="0 0 1277 91">
+<defs><style type="text/css"><![CDATA[ svg.railroad-diagram {
+  background-color: hsl(30,20%,95%);
+}
+svg.railroad-diagram path {
+  stroke-width: 3;
+  stroke: black;
+  fill: none;
+}
+svg.railroad-diagram text {
+  font: bold 14px monospace;
+  text-anchor: middle;
+  cursor: pointer;
+}
+svg.railroad-diagram text.label {
+  text-anchor: start;
+}
+svg.railroad-diagram text.comment {
+  font: italic 12px monospace;
+}
+svg.railroad-diagram rect {
+  stroke-width: 3;
+  stroke: black;
+  fill: hsl(120,100%,90%);
+}
+ ]]></style></defs>
+<g transform="translate(.5 .5)">
+<path d="M 20 41 v 20 m 10 -20 v 20 m -10 -10 h 20.5"></path>
+<g>
+<path d="M40 51h0"></path>
+<path d="M1236 51h0"></path>
+<path d="M40 51h10"></path>
+<g>
+<path d="M50 51h0"></path>
+<path d="M118 51h0"></path>
+<rect x="50" y="40" width="68" height="22" rx="10" ry="10"></rect>
+<text x="84" y="55">recipe</text>
+</g>
+<path d="M118 51h10"></path>
+<g>
+<path d="M128 51h0"></path>
+<path d="M408 51h0"></path>
+<path d="M128 51a10 10 0 0 0 10 -10v0a10 10 0 0 1 10 -10"></path>
+<g>
+<path d="M148 31h240"></path>
+</g>
+<path d="M388 31a10 10 0 0 1 10 10v0a10 10 0 0 0 10 10"></path>
+<path d="M128 51h20"></path>
+<g>
+<path d="M148 51h0"></path>
+<path d="M388 51h0"></path>
+<path d="M148 51h10"></path>
+<g>
+<path d="M158 51h0"></path>
+<path d="M258 51h0"></path>
+<rect x="158" y="40" width="100" height="22"></rect>
+<text x="208" y="55">whiteSpace</text>
+</g>
+<path d="M258 51h10"></path>
+<path d="M268 51h10"></path>
+<g>
+<path d="M278 51h0"></path>
+<path d="M378 51h0"></path>
+<rect x="278" y="40" width="100" height="22"></rect>
+<text x="328" y="55">upperIdent</text>
+</g>
+<path d="M378 51h10"></path>
+</g>
+<path d="M388 51h20"></path>
+</g>
+<g>
+<path d="M408 51h0"></path>
+<path d="M664 51h0"></path>
+<path d="M408 51a10 10 0 0 0 10 -10v0a10 10 0 0 1 10 -10"></path>
+<g>
+<path d="M428 31h216"></path>
+</g>
+<path d="M644 31a10 10 0 0 1 10 10v0a10 10 0 0 0 10 10"></path>
+<path d="M408 51h20"></path>
+<g>
+<path d="M428 51h0"></path>
+<path d="M644 51h0"></path>
+<path d="M428 51h10"></path>
+<g>
+<path d="M438 51h0"></path>
+<path d="M538 51h0"></path>
+<rect x="438" y="40" width="100" height="22"></rect>
+<text x="488" y="55">whiteSpace</text>
+</g>
+<path d="M538 51h10"></path>
+<path d="M548 51h10"></path>
+<g>
+<path d="M558 51h0"></path>
+<path d="M634 51h0"></path>
+<rect x="558" y="40" width="76" height="22"></rect>
+<text x="596" y="55">TagList</text>
+</g>
+<path d="M634 51h10"></path>
+</g>
+<path d="M644 51h20"></path>
+</g>
+<path d="M664 51h10"></path>
+<g>
+<path d="M674 51h0"></path>
+<path d="M798 51h0"></path>
+<rect x="674" y="40" width="124" height="22"></rect>
+<text x="736" y="55">eolWhiteSpace</text>
+</g>
+<path d="M798 51h10"></path>
+<g>
+<path d="M808 51h0"></path>
+<path d="M1236 51h0"></path>
+<path d="M808 51a10 10 0 0 0 10 -10v-9a10 10 0 0 1 10 -10"></path>
+<g>
+<path d="M828 22h388"></path>
+</g>
+<path d="M1216 22a10 10 0 0 1 10 10v9a10 10 0 0 0 10 10"></path>
+<path d="M808 51h20"></path>
+<g>
+<path d="M828 51h0"></path>
+<path d="M1216 51h0"></path>
+<path d="M828 51h10"></path>
+<g>
+<path d="M838 51h0"></path>
+<path d="M906 51h0"></path>
+<rect x="838" y="40" width="68" height="22"></rect>
+<text x="872" y="55">Indent</text>
+</g>
+<path d="M906 51h10"></path>
+<g>
+<path d="M916 51h0"></path>
+<path d="M1216 51h0"></path>
+<path d="M916 51a10 10 0 0 0 10 -10v0a10 10 0 0 1 10 -10"></path>
+<g>
+<path d="M936 31h260"></path>
+</g>
+<path d="M1196 31a10 10 0 0 1 10 10v0a10 10 0 0 0 10 10"></path>
+<path d="M916 51h20"></path>
+<g>
+<path d="M936 51h0"></path>
+<path d="M1196 51h0"></path>
+<path d="M936 51h10"></path>
+<g>
+<path d="M946 51h0"></path>
+<path d="M1186 51h0"></path>
+<path d="M946 51h10"></path>
+<g>
+<path d="M956 51h0"></path>
+<path d="M1056 51h0"></path>
+<rect x="956" y="40" width="100" height="22"></rect>
+<text x="1006" y="55">SameIndent</text>
+</g>
+<path d="M1056 51h10"></path>
+<path d="M1066 51h10"></path>
+<g>
+<path d="M1076 51h0"></path>
+<path d="M1176 51h0"></path>
+<rect x="1076" y="40" width="100" height="22"></rect>
+<text x="1126" y="55">RecipeItem</text>
+</g>
+<path d="M1176 51h10"></path>
+</g>
+<path d="M1186 51h10"></path>
+<path d="M946 51a10 10 0 0 0 -10 10v0a10 10 0 0 0 10 10"></path>
+<g>
+<path d="M946 71h240"></path>
+</g>
+<path d="M1186 71a10 10 0 0 0 10 -10v0a10 10 0 0 0 -10 -10"></path>
+</g>
+<path d="M1196 51h20"></path>
+</g>
+</g>
+<path d="M1216 51h20"></path>
+</g>
+</g>
+<path d="M 1236 51 h 20 m -10 -10 v 20 m 10 -20 v 20"></path>
+</g>
+</svg>

@@ -1,0 +1,156 @@
+<?xml version="1.0" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" class="railroad-diagram" width="1121" height="102" viewBox="0 0 1121 102">
+<defs><style type="text/css"><![CDATA[ svg.railroad-diagram {
+  background-color: hsl(30,20%,95%);
+}
+svg.railroad-diagram path {
+  stroke-width: 3;
+  stroke: black;
+  fill: none;
+}
+svg.railroad-diagram text {
+  font: bold 14px monospace;
+  text-anchor: middle;
+  cursor: pointer;
+}
+svg.railroad-diagram text.label {
+  text-anchor: start;
+}
+svg.railroad-diagram text.comment {
+  font: italic 12px monospace;
+}
+svg.railroad-diagram rect {
+  stroke-width: 3;
+  stroke: black;
+  fill: hsl(120,100%,90%);
+}
+ ]]></style></defs>
+<g transform="translate(.5 .5)">
+<path d="M 20 31 v 20 m 10 -20 v 20 m -10 -10 h 20.5"></path>
+<g>
+<path d="M40 41h0"></path>
+<path d="M1080 41h0"></path>
+<g>
+<path d="M40 41h0"></path>
+<path d="M156 41h0"></path>
+<path d="M40 41h20"></path>
+<g>
+<path d="M60 41h0"></path>
+<path d="M136 41h0"></path>
+<rect x="60" y="30" width="76" height="22" rx="10" ry="10"></rect>
+<text x="98" y="45">provide</text>
+</g>
+<path d="M136 41h20"></path>
+<path d="M40 41a10 10 0 0 1 10 10v10a10 10 0 0 0 10 10"></path>
+<g>
+<path d="M60 71h0"></path>
+<path d="M136 71h0"></path>
+<rect x="60" y="60" width="76" height="22" rx="10" ry="10"></rect>
+<text x="98" y="75">consume</text>
+</g>
+<path d="M136 71a10 10 0 0 0 10 -10v-10a10 10 0 0 1 10 -10"></path>
+</g>
+<path d="M156 41h10"></path>
+<g>
+<path d="M166 41h0"></path>
+<path d="M266 41h0"></path>
+<rect x="166" y="30" width="100" height="22"></rect>
+<text x="216" y="45">whiteSpace</text>
+</g>
+<path d="M266 41h10"></path>
+<g>
+<path d="M276 41h0"></path>
+<path d="M416 41h0"></path>
+<path d="M276 41h20"></path>
+<g>
+<path d="M296 41h0"></path>
+<path d="M396 41h0"></path>
+<rect x="296" y="30" width="100" height="22"></rect>
+<text x="346" y="45">lowerIdent</text>
+</g>
+<path d="M396 41h20"></path>
+<path d="M276 41a10 10 0 0 1 10 10v10a10 10 0 0 0 10 10"></path>
+<g>
+<path d="M296 71h36"></path>
+<path d="M360 71h36"></path>
+<rect x="332" y="60" width="28" height="22" rx="10" ry="10"></rect>
+<text x="346" y="75">&#42;</text>
+</g>
+<path d="M396 71a10 10 0 0 0 10 -10v-10a10 10 0 0 1 10 -10"></path>
+</g>
+<g>
+<path d="M416 41h0"></path>
+<path d="M704 41h0"></path>
+<path d="M416 41a10 10 0 0 0 10 -10v0a10 10 0 0 1 10 -10"></path>
+<g>
+<path d="M436 21h248"></path>
+</g>
+<path d="M684 21a10 10 0 0 1 10 10v0a10 10 0 0 0 10 10"></path>
+<path d="M416 41h20"></path>
+<g>
+<path d="M436 41h0"></path>
+<path d="M684 41h0"></path>
+<path d="M436 41h10"></path>
+<g>
+<path d="M446 41h0"></path>
+<path d="M546 41h0"></path>
+<rect x="446" y="30" width="100" height="22"></rect>
+<text x="496" y="45">whiteSpace</text>
+</g>
+<path d="M546 41h10"></path>
+<path d="M556 41h10"></path>
+<g>
+<path d="M566 41h0"></path>
+<path d="M674 41h0"></path>
+<rect x="566" y="30" width="108" height="22"></rect>
+<text x="620" y="45">SlotViewRef</text>
+</g>
+<path d="M674 41h10"></path>
+</g>
+<path d="M684 41h20"></path>
+</g>
+<g>
+<path d="M704 41h0"></path>
+<path d="M936 41h0"></path>
+<path d="M704 41a10 10 0 0 0 10 -10v0a10 10 0 0 1 10 -10"></path>
+<g>
+<path d="M724 21h192"></path>
+</g>
+<path d="M916 21a10 10 0 0 1 10 10v0a10 10 0 0 0 10 10"></path>
+<path d="M704 41h20"></path>
+<g>
+<path d="M724 41h0"></path>
+<path d="M916 41h0"></path>
+<path d="M724 41h10"></path>
+<g>
+<path d="M734 41h0"></path>
+<path d="M834 41h0"></path>
+<rect x="734" y="30" width="100" height="22"></rect>
+<text x="784" y="45">whiteSpace</text>
+</g>
+<path d="M834 41h10"></path>
+<path d="M844 41h10"></path>
+<g>
+<path d="M854 41h0"></path>
+<path d="M906 41h0"></path>
+<rect x="854" y="30" width="52" height="22"></rect>
+<text x="880" y="45">Name</text>
+</g>
+<path d="M906 41h10"></path>
+</g>
+<path d="M916 41h20"></path>
+</g>
+<path d="M936 41h10"></path>
+<g>
+<path d="M946 41h0"></path>
+<path d="M1070 41h0"></path>
+<rect x="946" y="30" width="124" height="22"></rect>
+<text x="1008" y="45">eolWhiteSpace</text>
+</g>
+<path d="M1070 41h10"></path>
+</g>
+<path d="M 1080 41 h 20 m -10 -10 v 20 m 10 -20 v 20"></path>
+</g>
+</svg>
